@@ -1,5 +1,7 @@
-@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-Thin.woff2') format('woff2');font-weight:100;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-Light.woff2') format('woff2');font-weight:300;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-Medium.woff2') format('woff2');font-weight:500;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-DemiBold.woff2') format('woff2');font-weight:600;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-Bold.woff2') format('woff2');font-weight:700;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-ExtraBold.woff2') format('woff2');font-weight:800;font-style:normal;font-display:swap}@font-face{font-family:'Visby CF';src:url('../fonts/VisbyCF-Heavy.woff2') format('woff2');font-weight:900;font-style:normal;font-display:swap}
-@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@font-face{
+    font-family:'Visby CF';
+    src:url('../fonts/VisbyCF-Heavy.woff2') format('woff2');
+}
 *{
     margin:0;
     padding: 0;
@@ -21,24 +23,30 @@ h1{
     font-size: 52px;
     font-weight: 900;
     line-height: 62px;
+    letter-spacing: -5%;
 }
 h2{
     font-size: 32px;
+    letter-spacing: -5%;
 }
 h3{
     font-size: 28px;
     line-height: 35px;
+    letter-spacing: -5%;
 }
 h4{
     font-size: 24px;
     line-height: 37px;
+    letter-spacing: -5%;
 }
 h5{
     font-size: 20px;
     line-height: 31px;
+    letter-spacing: -5%;
 }
 h6{
     font-size: 18px;
+    letter-spacing: -5%;
 }
 p{
     font-size: 16px;
@@ -292,13 +300,14 @@ a{
     color: var(--purple);
 }
 /*generate*/
-.generate{
 
-    background: url('../images/generate__bg.png') no-repeat;
-}
 .generate__wrapper{
-    position: relative;
-    height: 800px;
+position: relative;
+  height: 800px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-end;
 }
 .generate__blocks{
     display: flex;
@@ -308,11 +317,13 @@ a{
     bottom:80px;
     left:175px;
 }
+.generate__previe{
+    z-index: 9998;
+}
 .generate__content{
-    position: absolute;
-    right: 0;
-    width: 613px;
-    top: 152px;
+    margin-left:110px;
+    position: relative;
+    z-index: 9999;
 }
 .generate__block{
     padding: 30px 35px;
@@ -550,8 +561,9 @@ a{
 .testimonials__wrapper{
     display: flex;
     flex-direction: row;
-    gap:60px;
+    gap:50px;
     align-items: center;
+    justify-content: center;
 }
 .testimonials__wrapper-image{
     position: relative;
